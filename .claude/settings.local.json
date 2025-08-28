@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(/home/debian/**)",
+      "Bash(sudo systemctl:*)",
+      "Bash(sudo docker:*)",
+      "Bash(timeout:*)",
+      "Bash(claude mcp list:*)",
+      "Read(/home/debian/**)",
+      "Read(/home/debian/**)",
+      "Bash(chmod:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
